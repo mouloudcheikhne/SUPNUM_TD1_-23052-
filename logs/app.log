@@ -1,2 +1,2 @@
-{"t":0,"l":"info","m":"Log session started","d":{"timestamp":"2025-11-19T20:55:44.940Z"}}
-{"t":6266,"l":"error","m":"[OrganizationService] Failed to fetch organization","d":{"organizationId":"37f8812b-6285-452c-a776-0449f8f6ab7c","error":"Error"}}
+{"t":0,"l":"info","m":"Log session started","d":{"timestamp":"2025-11-19T23:50:03.311Z"}}
+{"t":48255,"l":"info","m":"[OrganizationService] Successfully fetched organization","d":{"organizationId":"37f8812b-6285-452c-a776-0449f8f6ab7c","codeIndexingEnabled":false}}

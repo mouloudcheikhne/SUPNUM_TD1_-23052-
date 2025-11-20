@@ -11,4 +11,12 @@ public class AddServerDto {
 
     @NotBlank(message = "L'adresse IP est obligatoire")
     private String ipAdress;
+
+    // Constructeur par défaut requis pour JAXB
+    public AddServerDto() {}
+
+    public AddServerDto(String name, String ipAdress) {
+        this.name = name;
+        this.ipAdress = ipAdress;
+    }
 }
